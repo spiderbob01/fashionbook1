@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>明星穿搭 MVP 确认页</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero__content">
+        <p class="eyebrow">Fashion MVP / Step 1</p>
+        <h1>明星穿搭 Web 原型确认页</h1>
+        <p class="hero__desc">
+          第一版只验证内容丰富度与用户点击意愿，不放购买链接、不做 App、不重度依赖人工。
+        </p>
+        <div class="hero__tags">
+          <span>仅 Web / H5</span>
+          <span>仅同款</span>
+          <span>先做 10 位明星</span>
+          <span>AI 识别优先</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="panel">
+        <div class="panel__header">
+          <h2>已锁定范围</h2>
+          <p>这部分按你的要求先固定，不再反复讨论。</p>
+        </div>
+        <div class="decision-grid">
+          <article class="decision-card">
+            <span class="decision-card__label">产品形态</span>
+            <strong>先做 Web / H5</strong>
+            <p>不做 App，先验证是否值得继续投入。</p>
+          </article>
+          <article class="decision-card">
+            <span class="decision-card__label">交易链路</span>
+            <strong>先不放购买链接</strong>
+            <p>第一阶段只验证内容与交互，不验证导购。</p>
+          </article>
+          <article class="decision-card">
+            <span class="decision-card__label">识别目标</span>
+            <strong>只展示同款</strong>
+            <p>不做平替，不做疑似款分层，降低认知噪音。</p>
+          </article>
+          <article class="decision-card">
+            <span class="decision-card__label">运营方式</span>
+            <strong>尽量轻人工</strong>
+            <p>首批内容允许小规模校准，目标是验证 AI 可用性。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel__header">
+          <h2>你只需要确认 3 件事</h2>
+          <p>我把关键确认点压缩成三个，其他由我继续推进。</p>
+        </div>
+        <div id="confirmations" class="confirmations"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel__header">
+          <h2>首批 10 位明星建议</h2>
+          <p>选择标准是内容密度高、街拍/私服素材多、用户认知强、风格差异明显。</p>
+        </div>
+        <div id="stars" class="star-grid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel__header">
+          <h2>首页预览</h2>
+          <p>这里模拟用户第一眼看到的内容流，重点是点开率。</p>
+        </div>
+        <div id="feed" class="feed-grid"></div>
+      </section>
+
+      <section class="panel">
+        <div class="panel__header">
+          <h2>详情页预览</h2>
+          <p>图上点单品，下面立即出现同款信息。这是 MVP 的唯一核心交互。</p>
+        </div>
+        <div class="detail-preview">
+          <div class="detail-preview__image">
+            <img
+              src="https://coresg-normal.trae.ai/api/ide/v1/text_to_image?prompt=editorial%20fashion%20street%20style%20photo%2C%20stylish%20young%20woman%20walking%20in%20city%2C%20neutral%20luxury%20outfit%2C%20crossbody%20bag%2C%20ankle%20boots%2C%20clean%20background%2C%20high-end%20magazine%20look&image_size=portrait_16_9"
+              alt="穿搭预览"
+            />
+            <button class="hotspot hotspot--bag" data-item="bag">包</button>
+            <button class="hotspot hotspot--coat" data-item="coat">外套</button>
+            <button class="hotspot hotspot--boots" data-item="boots">靴子</button>
+          </div>
+          <div class="detail-preview__aside">
+            <div class="detail-preview__meta">
+              <p class="detail-preview__title">杨幂 / 机场私服 / 2026 春季感</p>
+              <p class="detail-preview__note">
+                交互原则：先看图，再点单品，再决定这条内容值不值得继续扩充。
+              </p>
+            </div>
+            <div id="items" class="item-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel">
+        <div class="panel__header">
+          <h2>下一步我会做什么</h2>
+          <p>你确认后，我就按这个顺序继续，不再展开写文档。</p>
+        </div>
+        <ol class="next-steps">
+          <li>按你确认的首批明星名单，整理真实内容池结构。</li>
+          <li>把首页和详情页继续做成更接近真实使用的 Web 页面。</li>
+          <li>补一个轻量后台视角，用于检查 AI 识别与内容入库效率。</li>
+        </ol>
+      </section>
+    </main>
+
+    <script src="./app.js"></script>
+  </body>
+</html>
